@@ -675,6 +675,15 @@
       margin: 0 0 12px;
     }
 
+    .extracted-options {
+      margin: 0 0 12px;
+      padding-left: 1.35rem;
+    }
+
+    .extracted-options li + li {
+      margin-top: 0.35rem;
+    }
+
     .item-number {
       display: inline-grid;
       place-items: center;
@@ -862,6 +871,7 @@
           <li><a class="nav-link" href="#questionnaire" data-section="questionnaire" data-panel="questionnaire">Cuestionario</a></li>
           <li><a class="nav-link" href="#concepts" data-section="concepts" data-panel="concepts">Conceptos</a></li>
           <li><a class="nav-link" href="#exam" data-section="exam" data-panel="exam">Examen diagnóstico</a></li>
+          <li><a class="nav-link" href="#extracted-exam" data-section="extracted-exam" data-panel="extracted-exam">Examen extraído</a></li>
         </ul>
       </nav>
     </aside>
@@ -3925,6 +3935,462 @@
       
 
 </section>
+      <section id="extracted-exam" class="panel" data-panel-content aria-labelledby="extracted-exam-title" hidden>
+        <div class="panel-header">
+          <div>
+            <h2 id="extracted-exam-title">Examen extraído</h2>
+            <p>30 reactivos extraídos con respuesta desplegable.</p>
+          </div>
+          <button class="button primary" id="toggle-all-extracted" type="button">
+            Mostrar todas las respuestas
+          </button>
+        </div>
+        <div class="study-grid">
+          <article class="study-card question-card" data-question-id="extracted-1">
+            <div class="question-row">
+              <span class="item-number">1</span>
+              <p>¿En qué año se llevó a cabo el primer censo oficial de población en México?</p>
+            </div>
+            <button class="button secondary toggle-answer-extracted" type="button"
+                    aria-expanded="false" aria-controls="answer-extracted-1">
+              Mostrar respuesta
+            </button>
+            <div class="answer" id="answer-extracted-1" hidden>
+              <strong>R_</strong> 1895.
+            </div>
+          </article>
+
+          <article class="study-card question-card" data-question-id="extracted-2">
+            <div class="question-row">
+              <span class="item-number">2</span>
+              <p>¿Cuál es aquel indicador que se calcula con base en la entrada (nacimiento), salida (defunción) y migración?</p>
+            </div>
+            <button class="button secondary toggle-answer-extracted" type="button"
+                    aria-expanded="false" aria-controls="answer-extracted-2">
+              Mostrar respuesta
+            </button>
+            <div class="answer" id="answer-extracted-2" hidden>
+              <strong>R_</strong> Crecimiento absoluto.
+            </div>
+          </article>
+
+          <article class="study-card question-card" data-question-id="extracted-3">
+            <div class="question-row">
+              <span class="item-number">3</span>
+              <p>¿Cuál de los siguientes elementos no corresponde a indicadores sociodemográficos?</p>
+            </div>
+            <button class="button secondary toggle-answer-extracted" type="button"
+                    aria-expanded="false" aria-controls="answer-extracted-3">
+              Mostrar respuesta
+            </button>
+            <div class="answer" id="answer-extracted-3" hidden>
+              <strong>R_</strong> Color de piel.
+            </div>
+          </article>
+
+          <article class="study-card question-card" data-question-id="extracted-4">
+            <div class="question-row">
+              <span class="item-number">4</span>
+              <p>¿Cuáles son los datos que se utilizan para formar una pirámide poblacional?</p>
+            </div>
+            <button class="button secondary toggle-answer-extracted" type="button"
+                    aria-expanded="false" aria-controls="answer-extracted-4">
+              Mostrar respuesta
+            </button>
+            <div class="answer" id="answer-extracted-4" hidden>
+              <strong>R_</strong> Edad y sexo.
+            </div>
+          </article>
+
+          <article class="study-card question-card" data-question-id="extracted-5">
+            <div class="question-row">
+              <span class="item-number">5</span>
+              <div>
+                <p>De los siguientes enunciados, ¿cuál es el verdadero?</p>
+                <ul class="extracted-options">
+                  <li>A) Los hogares homoparentales son aquellos que se encuentran formados por uno de los padres o hijos.</li>
+                  <li>B) Los hogares nucleares son aquellos que se encuentran formados por padre, madre y los hijos.</li>
+                  <li>C) Un hogar extenso es aquel en el que la relación de los hijos es distinta debido a las cuestiones de trabajo y distancia.</li>
+                  <li>D) La familia de hogar monoparental es aquella en la que se considera que el padre en la familia es el responsable de sostener al hogar y la madre es la que debe de cuidar y criar a los hijos dentro del hogar.</li>
+                </ul>
+              </div>
+            </div>
+            <button class="button secondary toggle-answer-extracted" type="button"
+                    aria-expanded="false" aria-controls="answer-extracted-5">
+              Mostrar respuesta
+            </button>
+            <div class="answer" id="answer-extracted-5" hidden>
+              <strong>R_</strong> B. Los hogares nucleares son aquellos que se encuentran formados por padre, madre y los hijos.
+            </div>
+          </article>
+
+          <article class="study-card question-card" data-question-id="extracted-6">
+            <div class="question-row">
+              <span class="item-number">6</span>
+              <p>Es un acuerdo entre países por el cual a las exportaciones se les deja de imponer aranceles algunos.</p>
+            </div>
+            <button class="button secondary toggle-answer-extracted" type="button"
+                    aria-expanded="false" aria-controls="answer-extracted-6">
+              Mostrar respuesta
+            </button>
+            <div class="answer" id="answer-extracted-6" hidden>
+              <strong>R_</strong> Tratado de libre comercio.
+            </div>
+          </article>
+
+          <article class="study-card question-card" data-question-id="extracted-7">
+            <div class="question-row">
+              <span class="item-number">7</span>
+              <p>¿Cuál es el nombre del indicador que mide el crecimiento económico general de un país y se obtiene de sumar todo lo que se produce a todo lo que se consume en un país?</p>
+            </div>
+            <button class="button secondary toggle-answer-extracted" type="button"
+                    aria-expanded="false" aria-controls="answer-extracted-7">
+              Mostrar respuesta
+            </button>
+            <div class="answer" id="answer-extracted-7" hidden>
+              <strong>R_</strong> PIB.
+            </div>
+          </article>
+
+          <article class="study-card question-card" data-question-id="extracted-8">
+            <div class="question-row">
+              <span class="item-number">8</span>
+              <p>¿Qué elementos permiten que los gobiernos y los órganos internacionales determinen si un país se está desarrollando económicamente?</p>
+            </div>
+            <button class="button secondary toggle-answer-extracted" type="button"
+                    aria-expanded="false" aria-controls="answer-extracted-8">
+              Mostrar respuesta
+            </button>
+            <div class="answer" id="answer-extracted-8" hidden>
+              <strong>R_</strong> El bienestar social, el crecimiento poblacional, la modernización y el desarrollo social.
+            </div>
+          </article>
+
+          <article class="study-card question-card" data-question-id="extracted-9">
+            <div class="question-row">
+              <span class="item-number">9</span>
+              <p>Completa el siguiente enunciado con la información que corresponda: El libre mercado, la economía planificada o la economía mixta son ejemplos de...</p>
+            </div>
+            <button class="button secondary toggle-answer-extracted" type="button"
+                    aria-expanded="false" aria-controls="answer-extracted-9">
+              Mostrar respuesta
+            </button>
+            <div class="answer" id="answer-extracted-9" hidden>
+              <strong>R_</strong> Que los gobiernos emplean para su desarrollo.
+            </div>
+          </article>
+
+          <article class="study-card question-card" data-question-id="extracted-10">
+            <div class="question-row">
+              <span class="item-number">10</span>
+              <p>Señala cuál de las siguientes propuestas NO forma parte del modelo de industrialización por sustitución de importaciones.</p>
+            </div>
+            <button class="button secondary toggle-answer-extracted" type="button"
+                    aria-expanded="false" aria-controls="answer-extracted-10">
+              Mostrar respuesta
+            </button>
+            <div class="answer" id="answer-extracted-10" hidden>
+              <strong>R_</strong> Gasto controlado del gobierno en servicio y garantía a la población.
+            </div>
+          </article>
+
+          <article class="study-card question-card" data-question-id="extracted-11">
+            <div class="question-row">
+              <span class="item-number">11</span>
+              <p>¿Cuál de los siguientes modelos de crecimiento se aplicó entre 1934 y 1985?</p>
+            </div>
+            <button class="button secondary toggle-answer-extracted" type="button"
+                    aria-expanded="false" aria-controls="answer-extracted-11">
+              Mostrar respuesta
+            </button>
+            <div class="answer" id="answer-extracted-11" hidden>
+              <strong>R_</strong> Industrialización por sustitución de importaciones (ISI).
+            </div>
+          </article>
+
+          <article class="study-card question-card" data-question-id="extracted-12">
+            <div class="question-row">
+              <span class="item-number">12</span>
+              <p>Es el conjunto de bienes territoriales que recibe a través del reparto agrario un núcleo o grupo de población mediante un proceso legal denominado dotación. El presidente Lázaro Cárdenas fortaleció esa figura y la convirtió en el motor de política de masas en el campo.</p>
+            </div>
+            <button class="button secondary toggle-answer-extracted" type="button"
+                    aria-expanded="false" aria-controls="answer-extracted-12">
+              Mostrar respuesta
+            </button>
+            <div class="answer" id="answer-extracted-12" hidden>
+              <strong>R_</strong> Ejido.
+            </div>
+          </article>
+
+          <article class="study-card question-card" data-question-id="extracted-13">
+            <div class="question-row">
+              <span class="item-number">13</span>
+              <p>¿Qué suceso dio origen a la Gran Depresión?</p>
+            </div>
+            <button class="button secondary toggle-answer-extracted" type="button"
+                    aria-expanded="false" aria-controls="answer-extracted-13">
+              Mostrar respuesta
+            </button>
+            <div class="answer" id="answer-extracted-13" hidden>
+              <strong>R_</strong> La caída de la bolsa de Wall Street.
+            </div>
+          </article>
+
+          <article class="study-card question-card" data-question-id="extracted-14">
+            <div class="question-row">
+              <span class="item-number">14</span>
+              <p>Identifica una de las características del modelo económico ISI en México:</p>
+            </div>
+            <button class="button secondary toggle-answer-extracted" type="button"
+                    aria-expanded="false" aria-controls="answer-extracted-14">
+              Mostrar respuesta
+            </button>
+            <div class="answer" id="answer-extracted-14" hidden>
+              <strong>R_</strong> Producción de bienes en el país para no depender de los bienes del exterior.
+            </div>
+          </article>
+
+          <article class="study-card question-card" data-question-id="extracted-15">
+            <div class="question-row">
+              <span class="item-number">15</span>
+              <p>Es la teoría que postula la unión de las personas en un Estado en vez de seguir viviendo separadas en un estado natural. Sus más grandes exponentes son Thomas Hobbes, John Locke y Jean-Jacques Rousseau.</p>
+            </div>
+            <button class="button secondary toggle-answer-extracted" type="button"
+                    aria-expanded="false" aria-controls="answer-extracted-15">
+              Mostrar respuesta
+            </button>
+            <div class="answer" id="answer-extracted-15" hidden>
+              <strong>R_</strong> Contrato social.
+            </div>
+          </article>
+
+          <article class="study-card question-card" data-question-id="extracted-16">
+            <div class="question-row">
+              <span class="item-number">16</span>
+              <p>Es el brazo activo del Estado que se encarga de crear, actualizar, proteger y hacer que se cumpla el marco jurídico que proporciona el Estado, así como de ejecutar las sanciones correspondientes a quien no las acate.</p>
+            </div>
+            <button class="button secondary toggle-answer-extracted" type="button"
+                    aria-expanded="false" aria-controls="answer-extracted-16">
+              Mostrar respuesta
+            </button>
+            <div class="answer" id="answer-extracted-16" hidden>
+              <strong>R_</strong> Gobierno.
+            </div>
+          </article>
+
+          <article class="study-card question-card" data-question-id="extracted-17">
+            <div class="question-row">
+              <span class="item-number">17</span>
+              <p>La Constitución mexicana se divide en dos partes:</p>
+            </div>
+            <button class="button secondary toggle-answer-extracted" type="button"
+                    aria-expanded="false" aria-controls="answer-extracted-17">
+              Mostrar respuesta
+            </button>
+            <div class="answer" id="answer-extracted-17" hidden>
+              <strong>R_</strong> Orgánica y dogmática.
+            </div>
+          </article>
+
+          <article class="study-card question-card" data-question-id="extracted-18">
+            <div class="question-row">
+              <span class="item-number">18</span>
+              <p>Es la norma máxima en la que se establecen los principios más importantes de una nación y la forma de organización general de su sistema político, es decir, el conjunto de reglas mediante las cuales el Estado, gobierno y sociedad deben interactuar.</p>
+            </div>
+            <button class="button secondary toggle-answer-extracted" type="button"
+                    aria-expanded="false" aria-controls="answer-extracted-18">
+              Mostrar respuesta
+            </button>
+            <div class="answer" id="answer-extracted-18" hidden>
+              <strong>R_</strong> Constitución.
+            </div>
+          </article>
+
+          <article class="study-card question-card" data-question-id="extracted-19">
+            <div class="question-row">
+              <span class="item-number">19</span>
+              <p>¿Cuál es el concepto fundamental del Estado que le permite definir sus propias instituciones y formas de gobierno, y determinar acciones sin intervención de otro Estado?</p>
+            </div>
+            <button class="button secondary toggle-answer-extracted" type="button"
+                    aria-expanded="false" aria-controls="answer-extracted-19">
+              Mostrar respuesta
+            </button>
+            <div class="answer" id="answer-extracted-19" hidden>
+              <strong>R_</strong> Soberanía.
+            </div>
+          </article>
+
+          <article class="study-card question-card" data-question-id="extracted-20">
+            <div class="question-row">
+              <span class="item-number">20</span>
+              <p>Son los derechos que en su mayoría responden a las demandas de una mejor calidad de vida mediante la satisfacción de educación, tierra justa, retribución del trabajo realizado y mejora de condiciones laborales.</p>
+            </div>
+            <button class="button secondary toggle-answer-extracted" type="button"
+                    aria-expanded="false" aria-controls="answer-extracted-20">
+              Mostrar respuesta
+            </button>
+            <div class="answer" id="answer-extracted-20" hidden>
+              <strong>R_</strong> Sociales.
+            </div>
+          </article>
+
+          <article class="study-card question-card" data-question-id="extracted-21">
+            <div class="question-row">
+              <span class="item-number">21</span>
+              <p>¿Qué años abarca el periodo presidencial de Adolfo Ruiz Cortines?</p>
+            </div>
+            <button class="button secondary toggle-answer-extracted" type="button"
+                    aria-expanded="false" aria-controls="answer-extracted-21">
+              Mostrar respuesta
+            </button>
+            <div class="answer" id="answer-extracted-21" hidden>
+              <strong>R_</strong> 1952 - 1958.
+            </div>
+          </article>
+
+          <article class="study-card question-card" data-question-id="extracted-22">
+            <div class="question-row">
+              <span class="item-number">22</span>
+              <p>¿Cuál es la doctrina que promueve la organización de la colectividad sobre la base de las asociaciones representativas de los intereses de las actividades profesionales?</p>
+            </div>
+            <button class="button secondary toggle-answer-extracted" type="button"
+                    aria-expanded="false" aria-controls="answer-extracted-22">
+              Mostrar respuesta
+            </button>
+            <div class="answer" id="answer-extracted-22" hidden>
+              <strong>R_</strong> Corporativismo.
+            </div>
+          </article>
+
+          <article class="study-card question-card" data-question-id="extracted-23">
+            <div class="question-row">
+              <span class="item-number">23</span>
+              <p>Al ejercer su soberanía, el pueblo mexicano ha establecido su forma de gobierno en los términos del artículo 40 de la Constitución Política de los Estados Unidos Mexicanos como una:</p>
+            </div>
+            <button class="button secondary toggle-answer-extracted" type="button"
+                    aria-expanded="false" aria-controls="answer-extracted-23">
+              Mostrar respuesta
+            </button>
+            <div class="answer" id="answer-extracted-23" hidden>
+              <strong>R_</strong> República representativa, democrática, federal, compuesta de Estados libres y soberanos en lo concerniente a su régimen interior, pero unidos en una federación integrada según los principios de la ley fundamental.
+            </div>
+          </article>
+
+          <article class="study-card question-card" data-question-id="extracted-24">
+            <div class="question-row">
+              <span class="item-number">24</span>
+              <p>De los siguientes enunciados, ¿cuál se refiere al Poder Ejecutivo?</p>
+            </div>
+            <button class="button secondary toggle-answer-extracted" type="button"
+                    aria-expanded="false" aria-controls="answer-extracted-24">
+              Mostrar respuesta
+            </button>
+            <div class="answer" id="answer-extracted-24" hidden>
+              <strong>R_</strong> Se encarga de promulgar las leyes que expida el Congreso, así como nombrar y remover libremente a su gabinete y a los empleados de la administración pública federal.
+            </div>
+          </article>
+
+          <article class="study-card question-card" data-question-id="extracted-25">
+            <div class="question-row">
+              <span class="item-number">25</span>
+              <p>Son juicios promovidos para resolver conflictos entre órdenes de gobierno y poderes; los resuelve la SCJN e implican necesariamente un acto de autoridad.</p>
+            </div>
+            <button class="button secondary toggle-answer-extracted" type="button"
+                    aria-expanded="false" aria-controls="answer-extracted-25">
+              Mostrar respuesta
+            </button>
+            <div class="answer" id="answer-extracted-25" hidden>
+              <strong>R_</strong> Controversia constitucional.
+            </div>
+          </article>
+
+          <article class="study-card question-card" data-question-id="extracted-26">
+            <div class="question-row">
+              <span class="item-number">26</span>
+              <p>¿Cuál es la principal función que tiene la aplicación del censo que realiza el INEGI cada 10 años?</p>
+            </div>
+            <button class="button secondary toggle-answer-extracted" type="button"
+                    aria-expanded="false" aria-controls="answer-extracted-26">
+              Mostrar respuesta
+            </button>
+            <div class="answer" id="answer-extracted-26" hidden>
+              <strong>R_</strong> Describir a la población en un momento específico.
+            </div>
+          </article>
+
+          <article class="study-card question-card" data-question-id="extracted-27">
+            <div class="question-row">
+              <span class="item-number">27</span>
+              <div>
+                <p>¿Cuál de las siguientes facultades exclusivas NO corresponde a la Cámara de Diputados?</p>
+                <ul class="extracted-options">
+                  <li>A) Expedir el bando solemne para reconocer al presidente electo cuando lo declare el Tribunal Electoral del Poder Judicial de la Federación.</li>
+                  <li>B) Coordinar y evaluar el desempeño de la entidad de fiscalización superior.</li>
+                  <li>C) Autorizar la salida de tropas nacionales y la entrada de tropas extranjeras.</li>
+                  <li>D) Decidir si se procede penalmente contra el servidor público y ser el órgano de acusación de juicios políticos.</li>
+                </ul>
+              </div>
+            </div>
+            <button class="button secondary toggle-answer-extracted" type="button"
+                    aria-expanded="false" aria-controls="answer-extracted-27">
+              Mostrar respuesta
+            </button>
+            <div class="answer" id="answer-extracted-27" hidden>
+              <strong>R_</strong> C. Autorizar la salida de tropas nacionales y la entrada de tropas extranjeras.
+            </div>
+          </article>
+
+          <article class="study-card question-card" data-question-id="extracted-28">
+            <div class="question-row">
+              <span class="item-number">28</span>
+              <div>
+                <p>¿Cuál de las siguientes facultades exclusivas NO corresponde a la Cámara de Senadores?</p>
+                <ul class="extracted-options">
+                  <li>A) Autorizar la salida de tropas nacionales y la entrada de tropas extranjeras.</li>
+                  <li>B) Coordinar y evaluar el desempeño de la entidad de fiscalización superior.</li>
+                  <li>C) Declarar la desaparición de poderes en un estado y nombrar un gobernador provisional.</li>
+                  <li>D) Ser jurado de sentencia de los juicios políticos de servidores públicos.</li>
+                </ul>
+              </div>
+            </div>
+            <button class="button secondary toggle-answer-extracted" type="button"
+                    aria-expanded="false" aria-controls="answer-extracted-28">
+              Mostrar respuesta
+            </button>
+            <div class="answer" id="answer-extracted-28" hidden>
+              <strong>R_</strong> B. Coordinar y evaluar el desempeño de la entidad de fiscalización superior.
+            </div>
+          </article>
+
+          <article class="study-card question-card" data-question-id="extracted-29">
+            <div class="question-row">
+              <span class="item-number">29</span>
+              <p>¿Cuál es el órgano de mayor jerarquía dentro del Poder Judicial mexicano?</p>
+            </div>
+            <button class="button secondary toggle-answer-extracted" type="button"
+                    aria-expanded="false" aria-controls="answer-extracted-29">
+              Mostrar respuesta
+            </button>
+            <div class="answer" id="answer-extracted-29" hidden>
+              <strong>R_</strong> Suprema Corte de Justicia de la Nación.
+            </div>
+          </article>
+
+          <article class="study-card question-card" data-question-id="extracted-30">
+            <div class="question-row">
+              <span class="item-number">30</span>
+              <p>¿Qué sector de la sociedad civil desempeñó el papel protagónico y central en el movimiento social y político de 1968 en México?</p>
+            </div>
+            <button class="button secondary toggle-answer-extracted" type="button"
+                    aria-expanded="false" aria-controls="answer-extracted-30">
+              Mostrar respuesta
+            </button>
+            <div class="answer" id="answer-extracted-30" hidden>
+              <strong>R_</strong> Estudiantes.
+            </div>
+          </article>
+        </div>
+      </section>
     </div>
   </main>
 
@@ -9214,6 +9680,10 @@
         button.addEventListener("click", () => toggleAnswer(button));
       });
 
+      document.querySelectorAll(".toggle-answer-extracted").forEach((button) => {
+        button.addEventListener("click", () => toggleAnswer(button));
+      });
+
       const toggleAll = document.getElementById("toggle-all");
       toggleAll.addEventListener("click", () => {
         const buttons = [...document.querySelectorAll(".toggle-answer")];
@@ -9228,6 +9698,24 @@
           button.textContent = shouldShow ? "Ocultar respuesta" : "Mostrar respuesta";
         });
         toggleAll.textContent = shouldShow
+          ? "Ocultar todas las respuestas"
+          : "Mostrar todas las respuestas";
+      });
+
+      const toggleAllExtracted = document.getElementById("toggle-all-extracted");
+      toggleAllExtracted.addEventListener("click", () => {
+        const buttons = [...document.querySelectorAll(".toggle-answer-extracted")];
+        const shouldShow = buttons.some((button) => {
+          const answer = document.getElementById(button.getAttribute("aria-controls"));
+          return answer.hidden;
+        });
+        buttons.forEach((button) => {
+          const answer = document.getElementById(button.getAttribute("aria-controls"));
+          answer.hidden = !shouldShow;
+          button.setAttribute("aria-expanded", String(shouldShow));
+          button.textContent = shouldShow ? "Ocultar respuesta" : "Mostrar respuesta";
+        });
+        toggleAllExtracted.textContent = shouldShow
           ? "Ocultar todas las respuestas"
           : "Mostrar todas las respuestas";
       });
