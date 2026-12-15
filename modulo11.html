@@ -430,6 +430,7 @@
           <li><a class="nav-link" href="#cuestionario" data-panel="cuestionario">Cuestionario</a></li>
           <li><a class="nav-link" href="#conceptos" data-panel="conceptos">Conceptos</a></li>
           <li><a class="nav-link" href="#examen" data-panel="examen">Examen diagnóstico</a></li>
+          <li><a class="nav-link" href="#examen-extraido" data-panel="examen-extraido">Examen extraído</a></li>
         </ul>
       </nav>
     </aside>
@@ -501,6 +502,19 @@
           <p id="result-breakdown"></p>
           <button id="restart-exam" class="button primary" type="button">Generar nuevo examen</button>
         </div>
+      </section>
+
+      <section id="examen-extraido" class="panel" data-panel-content hidden>
+        <header class="panel-header">
+          <h2>Examen extraído</h2>
+          <p>30 reactivos extraídos con respuesta desplegable.</p>
+        </header>
+        <div class="toolbar">
+          <button id="toggle-all-extracted-answers" class="button" type="button" disabled>
+            Mostrar todas las respuestas
+          </button>
+        </div>
+        <div id="extracted-exam-list" class="questionnaire-list" aria-live="polite"></div>
       </section>
     </div>
   </main>
@@ -4439,6 +4453,127 @@ Una interpretación de la historia puede atribuir responsabilidad a colonizació
 110. **Acuerdos de Oslo:** Negociaciones de 1993 entre la OLP e Israel que llevaron al reconocimiento mutuo y crearon la Autoridad Nacional Palestina para gobernar Gaza y parte de Cisjordania; dejaron sin resolver Jerusalén, refugiados, asentamientos y fronteras.
 </script>
 
+  <script type="text/plain" id="source-examen-extraido"># Cuestionario de Estudio
+
+1. ¿En qué fecha ocurrió la Revolución cubana?
+
+   **R\_** 1 de enero de 1959.
+
+2. El movimiento bélico que puso fin a la dictadura de la familia Somoza en Nicaragua se conoce como Revolución Sandinista y ocurrió en:
+
+   **R\_** Nicaragua.
+
+3. ¿Cómo se llama la crisis que se desató en 1962 cuando la URSS proyectó instalar misiles en Cuba para la supuesta producción de armamento nuclear?
+
+   **R\_** Crisis de los misiles.
+
+4. Cita el periodo que abarcó la República Nacional de China, encabezada por Chiang Kai-shek, que pronto inició la represión a los comunistas en China.
+
+   **R\_** 1927 a 1949.
+
+5. ¿Qué general polaco accedió al poder en 1981 e introdujo la ley marcial?
+
+   **R\_** Wojciech Jaruzelski.
+
+6. ¿Qué dictador portugués accedió al poder en 1926?
+
+   **R\_** Antonio de Oliveira Salazar.
+
+7. ¿Qué personaje mantuvo unidos a los Estados yugoslavos y participó en la creación de la Federación Balcánica?
+
+   **R\_** Josip Broz Tito.
+
+8. ¿Cuáles fueron los dos motivos principales del conflicto yugoslavo?
+
+   **R\_** Diferencias políticas y económicas.
+
+9. De los siguientes acontecimientos, ¿cuál NO corresponde a la transformación sudafricana?
+
+   **R\_** Nombramiento de Nelson Mandela como presidente de Sudáfrica por parte de la reina Isabel II en 1980.
+
+10. ¿Cuál era uno de los pilares estratégicos que perseguía el nazismo?
+
+    **R\_** Transformación política.
+
+11. ¿Cuál es el compuesto que contiene la información genética de cada persona y forma parte de las células?
+
+    **R\_** ADN.
+
+12. ¿Qué proyecto propuso Tim Berners-Lee en 1989, que consistía en permitir a las personas trabajar en conjunto y compartir conocimientos mediante una red de documentos de hipertexto a distancia?
+
+    **R\_** World Wide Web (WWW).
+
+13. ¿Qué movimiento juvenil que inició en la posguerra ha sido transgeneracional y refleja las situaciones cambiantes y las tendencias de un mundo cada vez más intercomunicado? En sus inicios tuvo su máxima representación en Elvis Presley.
+
+    **R\_** Rock and roll.
+
+14. ¿Qué movimiento pictórico francés surgió como reacción al arte académico y tiene entre sus principales exponentes a Claude Monet?
+
+    **R\_** Impresionismo.
+
+15. ¿Qué historieta de origen argentino está basada en una niña de seis años, hija de una familia de clase media, que se caracteriza por sus reflexiones críticas sobre la sociedad?
+
+    **R\_** Mafalda.
+
+16. ¿Qué rama de la economía estudia el comportamiento general del sistema económico de un país o conjunto de países, incluyendo la producción global, la inversión, el consumo y los precios?
+
+    **R\_** Macroeconomía.
+
+17. ¿Qué organización nace a partir de la negociación de la Ronda de Uruguay en 1995?
+
+    **R\_** Organización Mundial del Comercio (OMC).
+
+18. ¿Cuál fue la unión económica y política en Europa que se creó mediante un tratado que entró en vigor en 1958?
+
+    **R\_** Comunidad Económica Europea (CEE).
+
+19. ¿Cómo funciona la Organización de las Naciones Unidas (ONU)?
+
+    **R\_** La Asamblea General funciona como un mecanismo de concertación política, mientras que el Consejo de Seguridad es un organismo encargado del control y la vigilancia de las situaciones de crisis políticas o militares.
+
+20. ¿Cómo se llama el conjunto de operaciones comerciales y financieras que tienen por objeto obtener un beneficio económico basado en las fluctuaciones de los precios?
+
+    **R\_** Especulación.
+
+21. ¿Cómo se denomina al punto A en la intersección de las curvas de oferta y demanda?
+
+    **R\_** Punto de equilibrio.
+
+22. ¿Qué impuesto es un gravamen aplicado a los bienes objeto de importación o exportación?
+
+    **R\_** Arancel.
+
+23. ¿Cuál de las siguientes economías no es considerada una economía en crecimiento?
+
+    **R\_** Corea del Sur.
+
+24. ¿Qué es una potencia emergente?
+
+    **R\_** Países con muchas características de los países en desarrollo, pero que por razones geopolíticas o económicas gozan de ciertos márgenes de maniobra frente a las grandes potencias.
+
+25. Según Max Weber, ¿cómo se denomina la capacidad técnica de gestión de los asuntos cotidianos del ciudadano y de los servicios proporcionados por el gobierno?
+
+    **R\_** Burocracia.
+
+26. ¿Cuál fue el origen de la crisis hipotecaria de 2008?
+
+    **R\_** Estados Unidos.
+
+27. ¿Cuál de los siguientes países europeos existe en la actualidad como Estado plurinacional?
+
+    **R\_** España, que integra distintas identidades nacionales, como la catalana, gallega y vasca.
+
+28. ¿Qué acto masivo de terrorismo sucedió el 11 de septiembre de 2001?
+
+    **R\_** Ataque a las Torres Gemelas en Nueva York.
+
+29. ¿En qué ciudad y año se celebraron las pláticas entre Israel y Palestina, donde se acordó el establecimiento de la Autoridad Nacional Palestina?
+
+    **R\_** Oslo, Noruega, en 1993.
+
+30. ¿A qué tipo de terrorismo corresponden aquellos actos cuyo objetivo es afectar intereses políticos vinculados a una ideología y que habitualmente buscan tomar el poder?
+
+    **R\_** Terrorismo político-ideológico.</script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
 
@@ -4615,6 +4750,7 @@ Una interpretación de la historia puede atribuir responsabilidad a colonizació
     const state = {
       activePanel: "resumen",
       allAnswersVisible: false,
+      allExtractedAnswersVisible: false,
       examQuestions: [],
       currentQuestionIndex: 0,
       correctAnswers: 0,
@@ -4629,6 +4765,8 @@ Una interpretación de la historia puede atribuir responsabilidad a colonizació
       questionnaireList: document.getElementById("questionnaire-list"),
       conceptList: document.getElementById("concept-list"),
       toggleAllAnswers: document.getElementById("toggle-all-answers"),
+      extractedExamList: document.getElementById("extracted-exam-list"),
+      toggleAllExtractedAnswers: document.getElementById("toggle-all-extracted-answers"),
       examStart: document.getElementById("exam-start"),
       examRun: document.getElementById("exam-run"),
       examResult: document.getElementById("exam-result"),
@@ -4731,6 +4869,27 @@ Una interpretación de la historia puede atribuir responsabilidad a colonizació
           number: Number(numbered[1]),
           question: cleanMarkdown(reactivo[1]),
           answer: cleanMarkdown(reactivo[2])
+        });
+      }
+
+      return items;
+    }
+
+    function parseExtractedExam(source) {
+      const items = [];
+      const blocks = cleanSource(source).split(/\n(?=\d+\.\s+)/);
+
+      for (const block of blocks) {
+        const numbered = block.trim().match(/^(\d+)\.\s+([\s\S]+)$/);
+        if (!numbered) continue;
+
+        const reactivo = numbered[2].match(/^([\s\S]*?)\n\s*\*\*R\\?_\*\*\s*(.+)$/i);
+        if (!reactivo) continue;
+
+        items.push({
+          number: Number(numbered[1]),
+          question: cleanMarkdown(reactivo[1].replace(/\n/g, " ").trim()),
+          answer: cleanMarkdown(reactivo[2].replace(/\n/g, " ").trim())
         });
       }
 
@@ -4933,6 +5092,51 @@ Una interpretación de la historia puede atribuir responsabilidad a colonizació
       renderMath(elements.questionnaireList);
     }
 
+    function renderExtractedExam(items) {
+      elements.extractedExamList.replaceChildren();
+
+      if (items.length === 0) {
+        elements.extractedExamList.append(createEmptyState("No hay preguntas disponibles."));
+        elements.toggleAllExtractedAnswers.disabled = true;
+        return;
+      }
+
+      elements.toggleAllExtractedAnswers.disabled = false;
+
+      items.forEach((item, index) => {
+        const card = document.createElement("article");
+        card.className = "question-card";
+        const heading = document.createElement("h3");
+        heading.textContent = `${item.number}. ${item.question}`;
+        card.append(heading);
+
+        const toggle = document.createElement("button");
+        toggle.className = "answer-toggle";
+        toggle.type = "button";
+        toggle.dataset.extractedAnswerToggle = String(index);
+        toggle.setAttribute("aria-expanded", "false");
+        toggle.textContent = "Mostrar respuesta";
+
+        const answer = document.createElement("div");
+        answer.className = "answer";
+        answer.dataset.extractedAnswer = String(index);
+        const marker = document.createElement("strong");
+        marker.textContent = "R_";
+        answer.append(marker, document.createTextNode(` ${item.answer}`));
+
+        toggle.addEventListener("click", () => {
+          const visible = answer.classList.toggle("is-visible");
+          toggle.setAttribute("aria-expanded", String(visible));
+          toggle.textContent = visible ? "Ocultar respuesta" : "Mostrar respuesta";
+        });
+
+        card.append(toggle, answer);
+        elements.extractedExamList.append(card);
+      });
+
+      renderMath(elements.extractedExamList);
+    }
+
     function renderConcepts(items) {
       elements.conceptList.replaceChildren();
 
@@ -4968,6 +5172,25 @@ Una interpretación de la historia puede atribuir responsabilidad a colonizació
       }
 
       elements.toggleAllAnswers.textContent = state.allAnswersVisible
+        ? "Ocultar todas las respuestas"
+        : "Mostrar todas las respuestas";
+    }
+
+    function toggleAllExtractedAnswers() {
+      state.allExtractedAnswersVisible = !state.allExtractedAnswersVisible;
+
+      for (const answer of elements.extractedExamList.querySelectorAll("[data-extracted-answer]")) {
+        answer.classList.toggle("is-visible", state.allExtractedAnswersVisible);
+      }
+
+      for (const toggle of elements.extractedExamList.querySelectorAll("[data-extracted-answer-toggle]")) {
+        toggle.setAttribute("aria-expanded", String(state.allExtractedAnswersVisible));
+        toggle.textContent = state.allExtractedAnswersVisible
+          ? "Ocultar respuesta"
+          : "Mostrar respuesta";
+      }
+
+      elements.toggleAllExtractedAnswers.textContent = state.allExtractedAnswersVisible
         ? "Ocultar todas las respuestas"
         : "Mostrar todas las respuestas";
     }
@@ -5266,6 +5489,9 @@ Una interpretación de la historia puede atribuir responsabilidad a colonizació
       renderConcepts(
         parseConcepts(document.getElementById("source-conceptos").textContent)
       );
+      renderExtractedExam(
+        parseExtractedExam(document.getElementById("source-examen-extraido").textContent)
+      );
       initializeExam();
 
       elements.themeToggle.addEventListener("click", () => {
@@ -5274,6 +5500,7 @@ Una interpretación de la historia puede atribuir responsabilidad a colonizació
       });
 
       elements.toggleAllAnswers.addEventListener("click", toggleAllAnswers);
+      elements.toggleAllExtractedAnswers.addEventListener("click", toggleAllExtractedAnswers);
       elements.startExam.addEventListener("click", startExam);
       elements.restartExam.addEventListener("click", startExam);
       elements.nextQuestion.addEventListener("click", advanceExam);
