@@ -539,6 +539,92 @@
       }
     }
   </style>
+  <style>
+    .mp-audio-player {
+      position: fixed;
+      right: 16px;
+      bottom: 16px;
+      z-index: 60;
+      width: min(360px, calc(100vw - 32px));
+      padding: 10px;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      background: var(--surface);
+      color: var(--text);
+      box-shadow: var(--shadow);
+    }
+
+    .mp-audio-player[hidden],
+    .mp-audio-panel[hidden] {
+      display: none;
+    }
+
+    .mp-audio-toggle {
+      width: 100%;
+      padding: 0.65rem 0.9rem;
+      border: 1px solid var(--accent);
+      border-radius: 12px;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 750;
+    }
+
+    .mp-audio-panel {
+      margin-top: 10px;
+      display: grid;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .mp-audio-field {
+      display: grid;
+      gap: 4px;
+      min-width: 0;
+    }
+
+    .mp-audio-label {
+      color: var(--muted);
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+
+    .mp-audio-select {
+      width: 100%;
+      min-width: 0;
+      max-width: 100%;
+      padding: 0.55rem 0.65rem;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--surface-soft);
+      color: var(--text);
+      text-overflow: ellipsis;
+    }
+
+    .mp-audio-controls {
+      width: 100%;
+      max-width: 100%;
+    }
+
+    .mp-audio-status {
+      margin: 0;
+      min-height: 1.25em;
+      overflow: hidden;
+      color: var(--muted);
+      font-size: 0.78rem;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    @media (max-width: 640px) {
+      .mp-audio-player {
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        width: auto;
+        max-width: none;
+      }
+    }
+  </style>
 </head>
 
 <body>
@@ -663,6 +749,31 @@
 
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+
+  <div id="mp-audio-player" class="mp-audio-player" hidden>
+    <button
+      id="mp-audio-toggle"
+      class="mp-audio-toggle"
+      type="button"
+      aria-expanded="false"
+      aria-controls="mp-audio-panel"
+    >
+      Audio del resumen
+    </button>
+    <section id="mp-audio-panel" class="mp-audio-panel" aria-label="Reproductor de audio del resumen" hidden>
+      <div class="mp-audio-field">
+        <label class="mp-audio-label" for="mp-audio-select">Tema</label>
+        <select id="mp-audio-select" class="mp-audio-select"></select>
+      </div>
+      <audio
+        id="mp-audio-controls"
+        class="mp-audio-controls"
+        controls
+        preload="metadata"
+      ></audio>
+      <p id="mp-audio-status" class="mp-audio-status" aria-live="polite"></p>
+    </section>
+  </div>
 
   <script>
     "use strict";
@@ -4572,6 +4683,130 @@
     }
 
     initialize();
+  </script>
+  <script>
+    (() => {
+      const player = document.getElementById("mp-audio-player");
+      const toggle = document.getElementById("mp-audio-toggle");
+      const panel = document.getElementById("mp-audio-panel");
+      const select = document.getElementById("mp-audio-select");
+      const audio = document.getElementById("mp-audio-controls");
+      const status = document.getElementById("mp-audio-status");
+      const resumen = document.getElementById("resumen");
+
+      if (!player || !toggle || !panel || !select || !audio || !status || !resumen) {
+        return;
+      }
+
+      const playlist = [
+        { title: "Módulo 13. Argumentación", file: "Modulo_13_Argumentacion.mp3" },
+        { title: "Unidad 1 - Argumentación e investigación", file: "Unidad_1_Argumentacion_e_investigacion.mp3" },
+        { title: "La argumentación en la vida humana", file: "La_argumentacion_en_la_vida_humana.mp3" },
+        { title: "Tipos de problemas y campos disciplinares", file: "Tipos_de_problemas_y_campos_disciplinares.mp3" },
+        { title: "Factores que intervienen en la argumentación", file: "Factores_que_intervienen_en_la_argumentacion.mp3" },
+        { title: "La argumentación en los distintos campos disciplinares", file: "La_argumentacion_en_los_distintos_campos_disciplinares.mp3" },
+        { title: "Técnicas de investigación: observación, definición del tema y el problema, formulación de posturas/hipótesis e inicio de búsqueda y contrastación", file: "Tecnicas_de_investigacion_observacion_definicion_del_tema_y_el_problema_formulac.mp3" },
+        { title: "Técnicas de investigación: búsqueda de información y contrastación de las hipótesis", file: "Tecnicas_de_investigacion_busqueda_de_informacion_y_contrastacion_de_las_hipotes.mp3" },
+        { title: "La argumentación en la comunicación de los resultados de la investigación", file: "La_argumentacion_en_la_comunicacion_de_los_resultados_de_la_investigacion.mp3" },
+        { title: "Elementos y estructura de los argumentos", file: "Elementos_y_estructura_de_los_argumentos.mp3" },
+        { title: "Ética de la investigación y la escritura", file: "Etica_de_la_investigacion_y_la_escritura.mp3" },
+        { title: "Unidad 2 - Argumentos, ¿a favor o en contra?", file: "Unidad_2_Argumentos_a_favor_o_en_contra.mp3" },
+        { title: "Tipos de argumentos: deductivo y no deductivo", file: "Tipos_de_argumentos_deductivo_y_no_deductivo.mp3" },
+        { title: "Tipos de argumentos: estadístico y analógico", file: "Tipos_de_argumentos_estadistico_y_analogico.mp3" },
+        { title: "Elementos y estructura de una argumentación", file: "Elementos_y_estructura_de_una_argumentacion.mp3" },
+        { title: "El debate argumentativo sobre los transgénicos (Monsanto y Amigos de la Tierra)", file: "El_debate_argumentativo_sobre_los_transgenicos_Monsanto_y_Amigos_de_la_Tierra.mp3" },
+        { title: "Criterios de evaluación de una argumentación", file: "Criterios_de_evaluacion_de_una_argumentacion.mp3" },
+        { title: "Falacias", file: "Falacias.mp3" },
+        { title: "Aplicación: el texto publicitario como caso de análisis", file: "Aplicacion_el_texto_publicitario_como_caso_de_analisis.mp3" },
+        { title: "Unidad 3 - Textos argumentativos", file: "Unidad_3_Textos_argumentativos.mp3" },
+        { title: "Tipos de textos argumentativos", file: "Tipos_de_textos_argumentativos.mp3" },
+        { title: "Estructura y elementos de un texto argumentativo", file: "Estructura_y_elementos_de_un_texto_argumentativo.mp3" },
+        { title: "Técnicas para la investigación y presentación escrita: pre-escritura", file: "Tecnicas_para_la_investigacion_y_presentacion_escrita_pre_escritura.mp3" },
+        { title: "Técnicas para la investigación y presentación escrita: escritura", file: "Tecnicas_para_la_investigacion_y_presentacion_escrita_escritura.mp3" },
+        { title: "Ética de la investigación y la escritura: argumentación o discusión y posescritura", file: "Etica_de_la_investigacion_y_la_escritura_argumentacion_o_discusion_y_posescritur.mp3" },
+        { title: "Unidad 4 - Diálogos argumentativos", file: "Unidad_4_Dialogos_argumentativos.mp3" },
+        { title: "Argumentación no verbal y verbal", file: "Argumentacion_no_verbal_y_verbal.mp3" },
+        { title: "Estructura y elementos de un diálogo", file: "Estructura_y_elementos_de_un_dialogo.mp3" },
+        { title: "Reglas y ética del diálogo", file: "Reglas_y_etica_del_dialogo.mp3" },
+        { title: "Debate", file: "Debate.mp3" },
+        { title: "Mesa redonda", file: "Mesa_redonda.mp3" },
+        { title: "Foro", file: "Foro.mp3" },
+        { title: "Negociación", file: "Negociacion.mp3" },
+        { title: "Con respeto", file: "Con_respeto.mp3" }
+      ];
+
+      let currentIndex = 0;
+
+      for (let index = 0; index < playlist.length; index += 1) {
+        const option = document.createElement("option");
+        option.value = String(index);
+        option.textContent = playlist[index].title;
+        select.append(option);
+      }
+
+      function setCollapsed(collapsed) {
+        panel.hidden = collapsed;
+        toggle.setAttribute("aria-expanded", String(!collapsed));
+      }
+
+      function syncVisibility() {
+        const isSummaryActive = resumen.classList.contains("is-active") && !resumen.hidden;
+        player.hidden = !isSummaryActive;
+        if (!isSummaryActive) {
+          audio.pause();
+          setCollapsed(true);
+        }
+      }
+
+      function loadTrack(index, shouldPlay) {
+        currentIndex = (index + playlist.length) % playlist.length;
+        const track = playlist[currentIndex];
+        select.value = String(currentIndex);
+        status.textContent = `Tema ${currentIndex + 1} de ${playlist.length}: ${track.title}`;
+
+        try {
+          audio.pause();
+          audio.src = `audios/modulo13/${track.file}`;
+          audio.load();
+
+          if (shouldPlay) {
+            const playRequest = audio.play();
+            if (playRequest && typeof playRequest.catch === "function") {
+              playRequest.catch(() => {
+                status.textContent = "La reproducción automática fue bloqueada. Usa los controles de audio.";
+              });
+            }
+          }
+        } catch (error) {
+          status.textContent = "No se pudo cargar el tema seleccionado.";
+        }
+      }
+
+      toggle.addEventListener("click", () => {
+        setCollapsed(!panel.hidden);
+      });
+
+      select.addEventListener("change", () => {
+        loadTrack(Number(select.value), true);
+      });
+
+      audio.addEventListener("ended", () => {
+        loadTrack(currentIndex + 1, true);
+      });
+
+      audio.addEventListener("error", () => {
+        status.textContent = "No se pudo cargar el tema seleccionado.";
+      });
+
+      const observer = new MutationObserver(syncVisibility);
+      observer.observe(resumen, {
+        attributes: true,
+        attributeFilter: ["class", "hidden"]
+      });
+
+      syncVisibility();
+      loadTrack(0, false);
+    })();
   </script>
 </body>
 </html>
